@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-230253-EB5B-FixedDimensionIsoscelesFreeSetsDetermineSuperlinearDistances",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "13e12db43ea4e8af2f9fd43bc35c2c452c8b05a28836d266fce9df93b7720a68",
+      "source": {
+        "revision": "5f8372c2f9657d7f836ca4fd7ec7db4de82273d4",
+        "path": "README.md",
+        "sha256": "4424fa240e1baf5d4aac3023ae08f730b021a112a0c33ca82e5854bf68d35494",
+        "authors": [
+          "Paul Erdős",
+          "R. O. Davies"
+        ],
+        "locator": "Printed page 136, Section 14, item 5, equation (14.8) and the surrounding paragraph attributing the question to Erdős and R. O. Davies.",
+        "prior_credit": "Paul Erdős explicitly attributes the fixed-dimensional question to himself and R. O. Davies. The same paragraph records Straus’s observation when the dimension can grow with the point count."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $D(A)$ be the number of distinct distances determined by the whole set.\n$$D(A)=\\bigl|\\{\\lVert x-y\\rVert_2:x,y\\in A,\\ x\\ne y\\}\\bigr|.$$\nEach distance value is counted once, and both endpoints range over the whole set.\n\nFor every fixed integer $k\\ge 1$, is there a function $f_k:\\mathbb{N}\\to\\mathbb{R}$ with $f_k(n)\\to+\\infty$ as $n\\to\\infty$ such that every point set satisfying the assumptions in that dimension has $D(A)\\ge n f_k(n)$? The function may depend on the dimension.",
+          "title": "The Erdős–Davies superlinear distinct-distance question in each fixed Euclidean dimension",
+          "value": "The target fixes the Euclidean dimension before the growth rate is chosen. This expresses the uniform lower bound for all sets within each fixed dimension."
+        },
+        "zh": {
+          "statement": "记 $D(A)$ 为整个点集确定的不同距离数。\n$$D(A)=\\bigl|\\{\\lVert x-y\\rVert_2:x,y\\in A,\\ x\\ne y\\}\\bigr|.$$\n两个端点都遍历整个点集，每种距离值只计一次。\n\n对每个固定整数 $k\\ge 1$，是否存在函数 $f_k:\\mathbb{N}\\to\\mathbb{R}$，使得 $n\\to\\infty$ 时 $f_k(n)\\to+\\infty$，且该维数中每个满足假设的点集都满足 $D(A)\\ge n f_k(n)$？函数可以依赖维数。",
+          "title": "Erdős 与 Davies 关于各固定欧氏维数中不同距离数超线性增长的问题",
+          "value": "命题在选取增长率之前固定欧氏维数，明确同一固定维数中的所有点集共用一个下界。"
+        }
+      }
+    }
+  }
 }
